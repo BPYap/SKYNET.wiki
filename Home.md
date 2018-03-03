@@ -5,7 +5,8 @@ Url: http://datamall2.mytransport.sg/ltaodataservice/ERPRates
 
 Sample code to retrieve data:
 
-`import json
+```
+import json
 import urllib
 from urlparse import urlparse
 import httplib2 as http #External library
@@ -38,4 +39,5 @@ if __name__=="__main__":
  with open("bus_routes.json","w") as outfile:
  #Saving jsonObj["d"]
  json.dump(jsonObj, outfile, sort_keys=True, indent=4,
-ensure_ascii=False)`
+ensure_ascii=False)
+```
